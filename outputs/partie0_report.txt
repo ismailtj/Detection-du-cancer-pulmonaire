@@ -1,0 +1,86 @@
+--- Rapport EDA - Partie 0 ---
+Data file: patients_cancer_poumon.csv
+Rows,Cols: (184, 20)
+
+--- Aperçu (10 premières lignes) ---
+patient_id,age,sexe_masculin,presence_nodule,subtilite_nodule,taille_nodule_px,x_nodule_norm,y_nodule_norm,tabagisme_paquets_annee,toux_chronique,dyspnee,douleur_thoracique,perte_poids,spo2,antecedent_familial,risque_malignite,classe_jsrt_source,diagnostic_source,cancer_image,image_path
+JPCLN001,53,1,1,5,1,0.7979,0.3379,34.9,1,1,1,1,92,0,2,malin,malignant,1,jsrt_subset/malin/JPCLN001.jpg
+JPCLN002,78,0,1,5,1,0.7881,0.5322,31.4,1,0,0,0,95,0,1,benin,benign,0,jsrt_subset/benin/JPCLN002.jpg
+JPCLN003,63,0,1,5,1,0.6362,0.2183,34.9,1,1,1,1,92,1,2,malin,malignant,1,jsrt_subset/malin/JPCLN003.jpg
+JPCLN004,68,0,1,5,1,0.2959,0.4082,28.4,1,0,0,0,95,0,1,benin,benign,0,jsrt_subset/benin/JPCLN004.jpg
+JPCLN005,73,0,1,5,1,0.7021,0.3379,37.9,1,1,1,1,92,1,2,malin,malignant,1,jsrt_subset/malin/JPCLN005.jpg
+JPCLN006,64,0,1,5,1,0.3223,0.2559,27.2,1,0,0,0,95,0,1,benin,benign,0,jsrt_subset/benin/JPCLN006.jpg
+JPCLN007,69,1,1,5,1,0.2241,0.416,39.7,1,1,1,1,92,1,2,malin,malignant,1,jsrt_subset/malin/JPCLN007.jpg
+JPCLN008,44,0,1,5,1,0.248,0.458,21.2,1,0,0,0,95,0,1,benin,benign,0,jsrt_subset/benin/JPCLN008.jpg
+JPCLN009,61,0,1,5,1,0.7778,0.4541,34.3,1,1,1,1,92,1,2,malin,malignant,1,jsrt_subset/malin/JPCLN009.jpg
+JPCLN010,60,0,1,5,1,0.3159,0.29,34.0,1,1,1,1,92,0,2,malin,malignant,1,jsrt_subset/malin/JPCLN010.jpg
+
+--- Types de colonnes ---
+patient_id: object
+age: int64
+sexe_masculin: int64
+presence_nodule: int64
+subtilite_nodule: int64
+taille_nodule_px: int64
+x_nodule_norm: float64
+y_nodule_norm: float64
+tabagisme_paquets_annee: float64
+toux_chronique: int64
+dyspnee: int64
+douleur_thoracique: int64
+perte_poids: int64
+spo2: int64
+antecedent_familial: int64
+risque_malignite: int64
+classe_jsrt_source: object
+diagnostic_source: object
+cancer_image: int64
+image_path: object
+
+--- Valeurs manquantes (par colonne) ---
+patient_id: 0
+age: 0
+sexe_masculin: 0
+presence_nodule: 0
+subtilite_nodule: 0
+taille_nodule_px: 0
+x_nodule_norm: 0
+y_nodule_norm: 0
+tabagisme_paquets_annee: 0
+toux_chronique: 0
+dyspnee: 0
+douleur_thoracique: 0
+perte_poids: 0
+spo2: 0
+antecedent_familial: 0
+risque_malignite: 0
+classe_jsrt_source: 0
+diagnostic_source: 0
+cancer_image: 0
+image_path: 0
+
+--- Statistiques numériques (aperçu) ---
+       patient_id         age  sexe_masculin  ...  diagnostic_source  cancer_image                      image_path
+count         184  184.000000     184.000000  ...                184    184.000000                             184
+unique        184         NaN            NaN  ...                  3           NaN                             184
+top      JPCLN001         NaN            NaN  ...          malignant           NaN  jsrt_subset/malin/JPCLN001.jpg
+freq            1         NaN            NaN  ...                100           NaN                               1
+mean          NaN   59.331522       0.456522  ...                NaN      0.543478                             NaN
+
+[5 rows x 20 columns]
+
+--- Colonnes candidates pour cible / labels ---
+- risque_malignite
+- cancer_image
+- diagnostic_source
+- presence_nodule
+- sexe_masculin
+- subtilite_nodule
+- taille_nodule_px
+- toux_chronique
+- dyspnee
+- douleur_thoracique
+- perte_poids
+- spo2
+- antecedent_familial
+- classe_jsrt_source
